@@ -1,0 +1,10 @@
+import {build} from 'esbuild';
+import {cp,mkdir,rm,writeFile} from 'node:fs/promises';
+import {PROXY_ROUTES} from './worker/pages.js';
+await rm('pages',{recursive:true,force:true});
+await mkdir('pages',{recursive:true});
+await cp('web','pages',{recursive:true});
+await build({entryPoints:['src/app.js'],bundle:true,minify:true,outfile:'pages/app.js',target:['es2022'],legalComments:'eof'});
+await build({entryPoints:['worker/pages.js'],bundle:true,minify:true,format:'esm',platform:'browser',outfile:'pages/_worker.js',target:['es2022'],legalComments:'eof'});
+await writeFile('pages/_routes.json',JSON.stringify({version:1,include:PROXY_ROUTES,exclude:[]},null,2)+'\n');
+console.log('Cloudflare Pages: pasta pages/ pronta, com _worker.js e rotas do mapa.');

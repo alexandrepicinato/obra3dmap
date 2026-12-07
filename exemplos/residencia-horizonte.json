@@ -1,0 +1,2826 @@
+{
+  "version": 1,
+  "name": "Residência Horizonte",
+  "source": "demo",
+  "subtitle": "Modelo demonstrativo · 2 pavimentos",
+  "elements": [
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        -5,
+        -0.22,
+        -3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        -5,
+        1.55,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        -5,
+        4.7,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        -5,
+        -0.22,
+        3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        -5,
+        1.55,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        -5,
+        4.7,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        0,
+        -0.22,
+        -3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        0,
+        1.55,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        0,
+        4.7,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        0,
+        -0.22,
+        3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        0,
+        1.55,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        0,
+        4.7,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        5,
+        -0.22,
+        -3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        5,
+        1.55,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        5,
+        4.7,
+        -3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "fundacoes",
+      "name": "Sapata isolada",
+      "p": [
+        5,
+        -0.22,
+        3.7
+      ],
+      "size": [
+        1,
+        0.4,
+        1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        5,
+        1.55,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Pilar pré-moldado",
+      "p": [
+        5,
+        4.7,
+        3.7
+      ],
+      "size": [
+        0.28,
+        3.1,
+        0.28
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga longitudinal",
+      "p": [
+        0,
+        2.98,
+        -3.7
+      ],
+      "size": [
+        10.25,
+        0.33,
+        0.25
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga longitudinal",
+      "p": [
+        0,
+        2.98,
+        3.7
+      ],
+      "size": [
+        10.25,
+        0.33,
+        0.25
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        -5,
+        2.98,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        0,
+        2.98,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        5,
+        2.98,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga longitudinal",
+      "p": [
+        0,
+        6.13,
+        -3.7
+      ],
+      "size": [
+        10.25,
+        0.33,
+        0.25
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga longitudinal",
+      "p": [
+        0,
+        6.13,
+        3.7
+      ],
+      "size": [
+        10.25,
+        0.33,
+        0.25
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        -5,
+        6.13,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        0,
+        6.13,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Viga transversal",
+      "p": [
+        5,
+        6.13,
+        0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        7.5
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "lajes",
+      "name": "Radier térreo",
+      "p": [
+        0,
+        -0.04,
+        0
+      ],
+      "size": [
+        10.5,
+        0.18,
+        7.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "lajes",
+      "name": "Laje superior",
+      "p": [
+        0,
+        3.11,
+        -0.8
+      ],
+      "size": [
+        10.4,
+        0.18,
+        6.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Piso térreo",
+      "p": [
+        0,
+        0.065,
+        0
+      ],
+      "size": [
+        10.05,
+        0.025,
+        7.4
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Piso superior",
+      "p": [
+        0,
+        3.215,
+        -0.8
+      ],
+      "size": [
+        10.05,
+        0.025,
+        5.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        0.5,
+        -3.7
+      ],
+      "size": [
+        9.7,
+        1,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        0.5,
+        -3.7875
+      ],
+      "size": [
+        9.7,
+        1,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        0.5,
+        -3.806
+      ],
+      "size": [
+        9.7,
+        1,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        0.5,
+        -3.6125000000000003
+      ],
+      "size": [
+        9.7,
+        1,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        0.5,
+        -3.5940000000000003
+      ],
+      "size": [
+        9.7,
+        1,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        2.68,
+        -3.7
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        2.68,
+        -3.7875
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        2.68,
+        -3.806
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        2.68,
+        -3.6125000000000003
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        2.68,
+        -3.5940000000000003
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -4.15,
+        1.8,
+        -3.7
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.15,
+        1.8,
+        -3.7875
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.15,
+        1.8,
+        -3.806
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.15,
+        1.8,
+        -3.6125000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.15,
+        1.8,
+        -3.5940000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        1.8,
+        -3.7
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        1.8,
+        -3.7875
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        1.8,
+        -3.806
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        1.8,
+        -3.6125000000000003
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        1.8,
+        -3.5940000000000003
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        4.15,
+        1.8,
+        -3.7
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.15,
+        1.8,
+        -3.7875
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.15,
+        1.8,
+        -3.806
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.15,
+        1.8,
+        -3.6125000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.15,
+        1.8,
+        -3.5940000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Vidro de janela",
+      "p": [
+        -2.75,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        1.35,
+        1.4,
+        0.05
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        -3.45,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        -2.05,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        -2.75,
+        1.02,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        -2.75,
+        2.48,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Vidro de janela",
+      "p": [
+        2.75,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        1.35,
+        1.4,
+        0.05
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        2.05,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        3.45,
+        1.75,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        2.75,
+        1.02,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        2.75,
+        2.48,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -5,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.15,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -5.0875,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -5.106,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.9125,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.894,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        5,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.15,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.9125,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.894,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        5.0875,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        5.106,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        1.45,
+        -1.9
+      ],
+      "size": [
+        0.15,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -0.0875,
+        1.45,
+        -1.9
+      ],
+      "size": [
+        0.025,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -0.10600000000000001,
+        1.45,
+        -1.9
+      ],
+      "size": [
+        0.012,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0.0875,
+        1.45,
+        -1.9
+      ],
+      "size": [
+        0.025,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0.10600000000000001,
+        1.45,
+        -1.9
+      ],
+      "size": [
+        0.012,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        2.65,
+        0.8
+      ],
+      "size": [
+        0.15,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -0.0875,
+        2.65,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -0.10600000000000001,
+        2.65,
+        0.8
+      ],
+      "size": [
+        0.012,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0.0875,
+        2.65,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0.10600000000000001,
+        2.65,
+        0.8
+      ],
+      "size": [
+        0.012,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -2.5,
+        1.45,
+        -0.2
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -2.5,
+        1.45,
+        -0.2875
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -2.5,
+        1.45,
+        -0.30600000000000005
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -2.5,
+        1.45,
+        -0.11250000000000002
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -2.5,
+        1.45,
+        -0.094
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -3.55,
+        1.45,
+        3.7
+      ],
+      "size": [
+        2.7,
+        2.9,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -3.55,
+        1.45,
+        3.6125000000000003
+      ],
+      "size": [
+        2.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -3.55,
+        1.45,
+        3.5940000000000003
+      ],
+      "size": [
+        2.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -3.55,
+        1.45,
+        3.7875
+      ],
+      "size": [
+        2.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -3.55,
+        1.45,
+        3.806
+      ],
+      "size": [
+        2.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -1.4,
+        2.62,
+        3.7
+      ],
+      "size": [
+        1.6,
+        0.55,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -1.4,
+        2.62,
+        3.6125000000000003
+      ],
+      "size": [
+        1.6,
+        0.55,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -1.4,
+        2.62,
+        3.5940000000000003
+      ],
+      "size": [
+        1.6,
+        0.55,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -1.4,
+        2.62,
+        3.7875
+      ],
+      "size": [
+        1.6,
+        0.55,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -1.4,
+        2.62,
+        3.806
+      ],
+      "size": [
+        1.6,
+        0.55,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        3.65,
+        -3.7
+      ],
+      "size": [
+        9.7,
+        1,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        3.65,
+        -3.7875
+      ],
+      "size": [
+        9.7,
+        1,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        3.65,
+        -3.806
+      ],
+      "size": [
+        9.7,
+        1,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        3.65,
+        -3.6125000000000003
+      ],
+      "size": [
+        9.7,
+        1,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        3.65,
+        -3.5940000000000003
+      ],
+      "size": [
+        9.7,
+        1,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        5.83,
+        -3.7
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        5.83,
+        -3.7875
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        5.83,
+        -3.806
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        5.83,
+        -3.6125000000000003
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        5.83,
+        -3.5940000000000003
+      ],
+      "size": [
+        9.7,
+        0.45,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -4.15,
+        4.95,
+        -3.7
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.15,
+        4.95,
+        -3.7875
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.15,
+        4.95,
+        -3.806
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.15,
+        4.95,
+        -3.6125000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.15,
+        4.95,
+        -3.5940000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        4.95,
+        -3.7
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        4.95,
+        -3.7875
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        4.95,
+        -3.806
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0,
+        4.95,
+        -3.6125000000000003
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0,
+        4.95,
+        -3.5940000000000003
+      ],
+      "size": [
+        2.8,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        4.15,
+        4.95,
+        -3.7
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.15,
+        4.95,
+        -3.7875
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.15,
+        4.95,
+        -3.806
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.15,
+        4.95,
+        -3.6125000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.15,
+        4.95,
+        -3.5940000000000003
+      ],
+      "size": [
+        1.4,
+        1.6,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Vidro de janela",
+      "p": [
+        -2.75,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        1.35,
+        1.4,
+        0.05
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        -3.45,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        -2.05,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        -2.75,
+        4.17,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        -2.75,
+        5.63,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Vidro de janela",
+      "p": [
+        2.75,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        1.35,
+        1.4,
+        0.05
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        2.05,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Montante",
+      "p": [
+        3.45,
+        4.9,
+        -3.7
+      ],
+      "size": [
+        0.045,
+        1.48,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        2.75,
+        4.17,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Travessa de janela",
+      "p": [
+        2.75,
+        5.63,
+        -3.7
+      ],
+      "size": [
+        1.43,
+        0.045,
+        0.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -5,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.15,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -5.0875,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -5.106,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -4.9125,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -4.894,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        5,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.15,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        4.9125,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        4.894,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        5.0875,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.025,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        5.106,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        0.012,
+        2.9,
+        6.9
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        4.6,
+        -1.9
+      ],
+      "size": [
+        0.15,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -0.0875,
+        4.6,
+        -1.9
+      ],
+      "size": [
+        0.025,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -0.10600000000000001,
+        4.6,
+        -1.9
+      ],
+      "size": [
+        0.012,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0.0875,
+        4.6,
+        -1.9
+      ],
+      "size": [
+        0.025,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0.10600000000000001,
+        4.6,
+        -1.9
+      ],
+      "size": [
+        0.012,
+        2.9,
+        3.3
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        0,
+        5.8,
+        0.8
+      ],
+      "size": [
+        0.15,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -0.0875,
+        5.8,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -0.10600000000000001,
+        5.8,
+        0.8
+      ],
+      "size": [
+        0.012,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        0.0875,
+        5.8,
+        0.8
+      ],
+      "size": [
+        0.025,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        0.10600000000000001,
+        5.8,
+        0.8
+      ],
+      "size": [
+        0.012,
+        0.5,
+        2.1
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "alvenaria",
+      "name": "Vedação cerâmica",
+      "p": [
+        -2.5,
+        4.6,
+        -0.2
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.15
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -2.5,
+        4.6,
+        -0.2875
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -2.5,
+        4.6,
+        -0.30600000000000005
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "reboco",
+      "name": "Reboco de parede",
+      "p": [
+        -2.5,
+        4.6,
+        -0.11250000000000002
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.025
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "revestimento",
+      "name": "Acabamento de parede",
+      "p": [
+        -2.5,
+        4.6,
+        -0.094
+      ],
+      "size": [
+        4.7,
+        2.9,
+        0.012
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Guarda-corpo de vidro",
+      "p": [
+        0,
+        3.72,
+        2.4
+      ],
+      "size": [
+        9.65,
+        1,
+        0.055
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "esquadrias",
+      "name": "Corrimão",
+      "p": [
+        0,
+        4.23,
+        2.4
+      ],
+      "size": [
+        9.9,
+        0.055,
+        0.08
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.12,
+        3.7
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.26,
+        3.45
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.4,
+        3.2
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.54,
+        2.95
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.68,
+        2.7
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.8200000000000001,
+        2.45
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        0.9600000000000001,
+        2.2
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        1.1,
+        1.9500000000000002
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "premoldados",
+      "name": "Degrau de acesso",
+      "p": [
+        3.2,
+        1.2400000000000002,
+        1.7000000000000002
+      ],
+      "size": [
+        1.6,
+        0.18,
+        0.32
+      ],
+      "rot": 0
+    },
+    {
+      "kind": "box",
+      "layer": "cobertura",
+      "name": "Painel de cobertura",
+      "p": [
+        0,
+        6.35,
+        0
+      ],
+      "size": [
+        10.8,
+        0.18,
+        8.2
+      ],
+      "rot": 0
+    }
+  ],
+  "layers": {
+    "fundacoes": {
+      "visible": true,
+      "opacity": 1
+    },
+    "premoldados": {
+      "visible": true,
+      "opacity": 1
+    },
+    "alvenaria": {
+      "visible": true,
+      "opacity": 1
+    },
+    "reboco": {
+      "visible": true,
+      "opacity": 1
+    },
+    "revestimento": {
+      "visible": true,
+      "opacity": 1
+    },
+    "esquadrias": {
+      "visible": true,
+      "opacity": 1
+    },
+    "lajes": {
+      "visible": true,
+      "opacity": 1
+    },
+    "cobertura": {
+      "visible": false,
+      "opacity": 1
+    }
+  }
+}
